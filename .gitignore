@@ -1,0 +1,52 @@
+# --- Secrets & local config ---
+.env
+.env.*
+!.env.example
+
+# --- Credentials / keys (filename patterns) ---
+*secret*
+*token*
+*credential*
+*apikey*
+*api_key*
+*.pem
+*.p12
+*.pfx
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# --- Experiment & data artifacts ---
+experiments/
+output/
+sorted-output/
+source-data/
+mcp-config/
+prompts/
+prompts.json
+baseline_*.csv
+experiment_results.csv
+*.csv
+*.xlsx
+*.tsv
+*.parquet
+
+# --- IDE / OS ---
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Logs & caches ---
+*.log
+.cache/
+
+# --- Internal / draft (optional safety net) ---
+*メモ*.md
+*実験*.md
+*experiment_log*
